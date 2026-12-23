@@ -1,0 +1,1364 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REAL RDL DEDETIZAÇÃO | 35 Anos de Experiência em Controle de Pragas</title>
+    <meta name="description" content="Soluções profissionais em controle de pragas urbanas e higienização de tanques e reservatórios. 35 anos de experiência. Solicite seu orçamento pelo WhatsApp.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Inter & Space Grotesk -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Space Grotesk', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            black: '#050505',
+                            dark: '#0A0A0C',
+                            surface: '#111115',
+                            border: '#222228',
+                            neon: '#39FF14',
+                            neonHover: '#32E012',
+                            neonDim: 'rgba(57, 255, 20, 0.12)',
+                        }
+                    },
+                    boxShadow: {
+                        'neon-sm': '0 0 15px -3px rgba(57, 255, 20, 0.25)',
+                        'neon-md': '0 0 25px -5px rgba(57, 255, 20, 0.35)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #050505;
+            color: #F4F4F5;
+            overflow-x: hidden;
+        }
+        /* Subtle geometric grid pattern inspired by the triangular logo */
+        .bg-grid-pattern {
+            background-image: linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                              linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+        .triangle-accent {
+            clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #050505;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #222228;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #39FF14;
+        }
+        .glass-header {
+            background: rgba(5, 5, 5, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        /* Smooth modal animation */
+        @keyframes modalFadeIn {
+            from { opacity: 0; transform: scale(0.96) translateY(10px); }
+            to { opacity: 1; transform: scale(1) translateY(0); }
+        }
+        .modal-animate {
+            animation: modalFadeIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-brand-neon selection:text-brand-black">
+
+    <!-- HEADER / NAVIGATION -->
+    <header class="fixed top-0 left-0 right-0 z-50 glass-header border-b border-brand-border/80 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- Official Logo Representation (Triangular Geometric Symbol + REAL + RDL DEDETIZAÇÃO) -->
+                <a href="#inicio" class="flex items-center gap-3 group focus:outline-none">
+                    <!-- Preserved Geometric Triangular Identity -->
+                    <div class="relative w-10 h-10 flex items-center justify-center shrink-0">
+                        <svg viewBox="0 0 100 100" class="w-full h-full drop-shadow-[0_0_8px_rgba(57,255,20,0.45)] transition-transform duration-300 group-hover:scale-105" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Outer Triangle -->
+                            <path d="M50 8L92 84H8L50 8Z" stroke="#39FF14" stroke-width="7" stroke-linejoin="round"/>
+                            <!-- Inner Geometric Triangle -->
+                            <path d="M50 32L72 72H28L50 32Z" fill="#39FF14" fill-opacity="0.18" stroke="#39FF14" stroke-width="4" stroke-linejoin="round"/>
+                            <!-- Center Core -->
+                            <circle cx="50" cy="59" r="5" fill="#39FF14"/>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col leading-none">
+                        <span class="font-display font-bold text-xl tracking-wider text-white">REAL</span>
+                        <span class="text-[10px] font-semibold tracking-[0.22em] text-brand-neon mt-0.5">RDL DEDETIZAÇÃO</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden xl:flex items-center gap-7 text-sm font-medium text-zinc-300">
+                    <a href="#inicio" class="hover:text-brand-neon transition-colors">Início</a>
+                    <a href="#servicos" class="hover:text-brand-neon transition-colors">Serviços</a>
+                    <a href="#reservatorios" class="hover:text-brand-neon transition-colors">Reservatórios</a>
+                    <a href="#garantias" class="hover:text-brand-neon transition-colors">Garantias</a>
+                    <a href="#historia" class="hover:text-brand-neon transition-colors">História</a>
+                    <a href="#galeria" class="hover:text-brand-neon transition-colors">Galeria</a>
+                    <a href="#duvidas" class="hover:text-brand-neon transition-colors">Dúvidas</a>
+                </nav>
+
+                <!-- CTA & Mobile Toggle -->
+                <div class="flex items-center gap-3">
+                    <a href="#orcamento" class="hidden sm:inline-flex items-center gap-2 bg-brand-neon hover:bg-brand-neonHover text-brand-black font-display font-bold text-xs sm:text-sm px-5 py-2.5 rounded-lg transition-all duration-200 shadow-neon-sm hover:shadow-neon-md">
+                        SOLICITAR ORÇAMENTO
+                        <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                    </a>
+                    
+                    <!-- Cart Indicator if services added -->
+                    <a href="#orcamento" id="header-cart-badge" class="hidden relative p-2.5 rounded-lg bg-brand-surface border border-brand-border text-zinc-200 hover:border-brand-neon transition-colors" title="Serviços no orçamento">
+                        <i data-lucide="clipboard-list" class="w-5 h-5"></i>
+                        <span id="header-cart-count" class="absolute -top-1.5 -right-1.5 bg-brand-neon text-brand-black text-[10px] font-bold w-5 h-5 rounded-full flex items-center justify-center">0</span>
+                    </a>
+
+                    <!-- Mobile Menu Button -->
+                    <button id="mobile-menu-btn" aria-label="Abrir menu" class="xl:hidden p-2.5 rounded-lg bg-brand-surface border border-brand-border text-zinc-200 hover:text-brand-neon transition-colors">
+                        <i data-lucide="menu" class="w-5 h-5"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-menu" class="hidden xl:hidden bg-brand-dark border-b border-brand-border px-4 pt-2 pb-6 space-y-2">
+            <a href="#inicio" class="mobile-nav-link block px-4 py-3 rounded-lg text-zinc-200 hover:bg-brand-surface hover:text-brand-neon font-medium transition-colors">Início</a>
+            <a href="#servicos" class="mobile-nav-link block px-4 py-3 rounded-lg text-zinc-200 hover:bg-brand-surface hover:text-brand-neon font-medium transition-colors">Serviços</a>
+            <a href="#reservatorios" class="mobile-nav-link block px-4 py-3 rounded-lg text-zinc-200 hover:bg-brand-surface hover:text-brand-neon font-medium transition-colors">Reservatórios</a>
+            <a href="#garantias" class="mobile-nav-link block px-4 py-3 rounded-lg text-zinc-200 hover:bg-brand-surface hover:text-brand-neon font-medium transition-colors">Garantias</a>
+            <a href="#historia" class="mobile-nav-link block px-4 py-3 rounded-lg text-zinc-200 hover:bg-brand-surface hover:text-brand-neon font-medium transition-colors">História</a>
+            <a href="#galeria" class="mobile-nav-link block px-4 py-3 rounded-lg text-zinc-200 hover:bg-brand-surface hover:text-brand-neon font-medium transition-colors">Galeria</a>
+            <a href="#duvidas" class="mobile-nav-link block px-4 py-3 rounded-lg text-zinc-200 hover:bg-brand-surface hover:text-brand-neon font-medium transition-colors">Dúvidas</a>
+            <div class="pt-2">
+                <a href="#orcamento" class="mobile-nav-link w-full inline-flex justify-center items-center gap-2 bg-brand-neon text-brand-black font-display font-bold text-sm px-5 py-3.5 rounded-lg">
+                    SOLICITAR ORÇAMENTO
+                    <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="inicio" class="relative pt-28 pb-20 lg:pt-36 lg:pb-28 bg-grid-pattern overflow-hidden">
+        <!-- Subtle ambient glow -->
+        <div class="absolute top-1/4 -left-32 w-96 h-96 bg-brand-neon/10 rounded-full blur-[120px] pointer-events-none"></div>
+        <div class="absolute bottom-0 right-0 w-80 h-80 bg-brand-neon/5 rounded-full blur-[100px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="max-w-3xl space-y-8">
+                
+                <!-- Hero Text Column -->
+                <div class="space-y-8">
+                    <!-- Badge -->
+                    <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-brand-surface border border-brand-border">
+                        <span class="w-2 h-2 rounded-full bg-brand-neon animate-pulse"></span>
+                        <span class="text-xs font-semibold tracking-widest uppercase text-zinc-200">
+                            <span class="text-brand-neon">35 Anos</span> de Experiência
+                        </span>
+                    </div>
+
+                    <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white leading-[1.08]">
+                        PROTEÇÃO QUE VAI ALÉM DO <span class="text-brand-neon">CONTROLE.</span>
+                    </h1>
+
+                    <p class="text-lg sm:text-xl text-zinc-400 max-w-2xl leading-relaxed">
+                        Soluções profissionais em controle de pragas para ambientes residenciais, comerciais e institucionais.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                        <a href="#orcamento" class="inline-flex items-center justify-center gap-2.5 bg-brand-neon hover:bg-brand-neonHover text-brand-black font-display font-bold text-sm sm:text-base px-8 py-4 rounded-xl transition-all duration-200 shadow-neon-sm hover:shadow-neon-md">
+                            Solicitar orçamento
+                            <i data-lucide="clipboard-check" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#servicos" class="inline-flex items-center justify-center gap-2.5 bg-brand-surface hover:bg-zinc-900 text-white border border-brand-border hover:border-zinc-600 font-display font-semibold text-sm sm:text-base px-8 py-4 rounded-xl transition-all duration-200">
+                            Conhecer nossos serviços
+                            <i data-lucide="chevron-down" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+
+                    <!-- Trust Strip -->
+                    <div class="pt-6 border-t border-brand-border/70 flex flex-wrap items-center gap-x-8 gap-y-4 text-sm text-zinc-400">
+                        <div class="flex items-center gap-2">
+                            <i data-lucide="shield-check" class="w-4 h-4 text-brand-neon"></i>
+                            <span>Garantia de até 3 meses (pragas)</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <i data-lucide="droplets" class="w-4 h-4 text-brand-neon"></i>
+                            <span>Garantia de 6 meses (reservatórios)</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <i data-lucide="phone" class="w-4 h-4 text-brand-neon"></i>
+                            <span>(71) 3495-0207</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES CATALOG SECTION -->
+    <section id="servicos" class="py-20 lg:py-28 bg-brand-dark border-t border-brand-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Section Header -->
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+                <div class="max-w-2xl">
+                    <div class="inline-flex items-center gap-2 text-brand-neon text-xs font-semibold tracking-[0.2em] uppercase mb-3">
+                        <span class="w-2 h-2 triangle-accent bg-brand-neon inline-block"></span>
+                        Catálogo de Soluções
+                    </div>
+                    <h2 class="font-display text-3xl sm:text-4xl font-bold text-white tracking-tight">
+                        Serviços Especializados em Controle de Pragas
+                    </h2>
+                    <p class="text-zinc-400 mt-3 text-base">
+                        Selecione os serviços desejados para conhecer detalhes ou adicionar diretamente ao seu orçamento inteligente.
+                    </p>
+                </div>
+
+                <!-- Filter Tabs -->
+                <div class="inline-flex p-1.5 rounded-xl bg-brand-surface border border-brand-border self-start md:self-auto">
+                    <button type="button" onclick="filterServices('principais')" id="tab-principais" class="px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all bg-brand-neon text-brand-black">
+                        Principais (5)
+                    </button>
+                    <button type="button" onclick="filterServices('consulta')" id="tab-consulta" class="px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all text-zinc-400 hover:text-white">
+                        Sob Consulta (15)
+                    </button>
+                    <button type="button" onclick="filterServices('todos')" id="tab-todos" class="px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all text-zinc-400 hover:text-white">
+                        Todos (20)
+                    </button>
+                </div>
+            </div>
+
+            <!-- Dynamic Services Grid -->
+            <div id="services-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Populated via JavaScript -->
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SPECIAL SECTION: TANKS & RESERVOIRS -->
+    <section id="reservatorios" class="py-20 lg:py-28 bg-brand-black border-t border-brand-border relative overflow-hidden">
+        <div class="absolute right-0 top-1/2 -translate-y-1/2 w-96 h-96 bg-brand-neon/5 rounded-full blur-[120px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="max-w-3xl space-y-6">
+                
+                <!-- Reservoir Content Column -->
+                <div class="space-y-6">
+                    <div class="inline-flex items-center gap-2 text-brand-neon text-xs font-semibold tracking-[0.2em] uppercase">
+                        <span class="w-2 h-2 triangle-accent bg-brand-neon inline-block"></span>
+                        Serviço Especializado
+                    </div>
+
+                    <h2 class="font-display text-3xl sm:text-4xl font-bold text-white tracking-tight">
+                        HIGIENIZAÇÃO DE TANQUES E RESERVATÓRIOS
+                    </h2>
+
+                    <p class="text-zinc-300 text-base sm:text-lg leading-relaxed">
+                        Serviço de higienização de reservatórios, com atenção aos procedimentos de limpeza e conservação do ambiente.
+                    </p>
+
+                    <div class="p-5 rounded-xl bg-brand-surface border border-brand-border space-y-3">
+                        <div class="flex items-start gap-3">
+                            <div class="p-2 rounded-lg bg-brand-neonDim text-brand-neon shrink-0 mt-0.5">
+                                <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-display font-semibold text-white">Garantia de 6 meses</h3>
+                                <p class="text-sm text-zinc-400 mt-1">Conforme as condições oferecidas pela empresa no momento da contratação.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap gap-4 pt-2">
+                        <button type="button" onclick="addServiceAndScroll('reservatorios')" class="inline-flex items-center gap-2.5 bg-brand-neon hover:bg-brand-neonHover text-brand-black font-display font-bold text-sm px-7 py-3.5 rounded-xl transition-all shadow-neon-sm">
+                            <i data-lucide="plus-circle" class="w-5 h-5"></i>
+                            Adicionar ao orçamento
+                        </button>
+                        <a href="#orcamento" class="inline-flex items-center gap-2 bg-brand-surface hover:bg-zinc-900 border border-brand-border text-white font-semibold text-sm px-6 py-3.5 rounded-xl transition-colors">
+                            Solicitar avaliação
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GUARANTEES SECTION -->
+    <section id="garantias" class="py-20 bg-brand-dark border-t border-brand-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <div class="inline-flex items-center gap-2 text-brand-neon text-xs font-semibold tracking-[0.2em] uppercase mb-3">
+                    <span class="w-2 h-2 triangle-accent bg-brand-neon inline-block"></span>
+                    Compromisso com o Cliente
+                </div>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-white">Nossas Garantias</h2>
+                <p class="text-zinc-400 mt-3">Transparência e segurança nos serviços prestados pela REAL RDL DEDETIZAÇÃO.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+                <!-- Guarantee Card 1 -->
+                <div class="p-8 rounded-2xl bg-brand-surface border border-brand-border hover:border-brand-neon/50 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-brand-neonDim border border-brand-neon/30 flex items-center justify-center mb-6">
+                        <i data-lucide="bug-off" class="w-6 h-6 text-brand-neon"></i>
+                    </div>
+                    <p class="text-xs font-semibold uppercase tracking-widest text-zinc-400">Controle de pragas</p>
+                    <h3 class="font-display text-2xl sm:text-3xl font-bold text-white mt-2">
+                        GARANTIA DE ATÉ <span class="text-brand-neon">3 MESES.</span>
+                    </h3>
+                    <p class="text-sm text-zinc-400 mt-4 leading-relaxed">
+                        Consulte nossa equipe para informações adicionais sobre coberturas e condições aplicáveis ao seu ambiente e serviço contratado.
+                    </p>
+                </div>
+
+                <!-- Guarantee Card 2 -->
+                <div class="p-8 rounded-2xl bg-brand-surface border border-brand-border hover:border-brand-neon/50 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-brand-neonDim border border-brand-neon/30 flex items-center justify-center mb-6">
+                        <i data-lucide="droplets" class="w-6 h-6 text-brand-neon"></i>
+                    </div>
+                    <p class="text-xs font-semibold uppercase tracking-widest text-zinc-400">Lavagem de tanques e reservatórios</p>
+                    <h3 class="font-display text-2xl sm:text-3xl font-bold text-white mt-2">
+                        GARANTIA DE <span class="text-brand-neon">6 MESES.</span>
+                    </h3>
+                    <p class="text-sm text-zinc-400 mt-4 leading-relaxed">
+                        Consulte nossa equipe para informações adicionais sobre coberturas e condições oferecidas para a higienização de reservatórios.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SMART QUOTE SYSTEM -->
+    <section id="orcamento" class="py-20 lg:py-28 bg-brand-black border-t border-brand-border">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <div class="inline-flex items-center gap-2 text-brand-neon text-xs font-semibold tracking-[0.2em] uppercase mb-3">
+                    <span class="w-2 h-2 triangle-accent bg-brand-neon inline-block"></span>
+                    Atendimento Ágil
+                </div>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-white">
+                    Sistema de Orçamento Inteligente
+                </h2>
+                <p class="text-zinc-400 mt-3">
+                    Selecione um ou mais serviços abaixo, responda às perguntas específicas e envie seu resumo diretamente para nosso WhatsApp comercial.
+                </p>
+            </div>
+
+            <div class="bg-brand-dark border border-brand-border rounded-2xl p-6 sm:p-8 lg:p-10 shadow-2xl">
+                <form id="quote-form" class="space-y-10" novalidate>
+
+                    <!-- Step 1: Select Multiple Services -->
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between border-b border-brand-border pb-3">
+                            <h3 class="font-display text-lg font-bold text-white flex items-center gap-2.5">
+                                <span class="w-7 h-7 rounded-lg bg-brand-neon text-brand-black text-xs font-bold flex items-center justify-center">1</span>
+                                Selecione os Serviços Desejados
+                            </h3>
+                            <span id="selected-count-label" class="text-xs font-semibold text-brand-neon bg-brand-neonDim px-3 py-1 rounded-full">0 selecionados</span>
+                        </div>
+                        <p class="text-xs text-zinc-400">Você pode marcar quantos serviços precisar simultaneamente.</p>
+                        
+                        <div id="quote-services-checkboxes" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 max-h-72 overflow-y-auto pr-1">
+                            <!-- Populated by JS -->
+                        </div>
+                    </div>
+
+                    <!-- Step 2: Adaptive Questions Container -->
+                    <div id="adaptive-questions-wrapper" class="hidden space-y-6">
+                        <div class="border-b border-brand-border pb-3">
+                            <h3 class="font-display text-lg font-bold text-white flex items-center gap-2.5">
+                                <span class="w-7 h-7 rounded-lg bg-brand-neon text-brand-black text-xs font-bold flex items-center justify-center">2</span>
+                                Detalhes dos Serviços Selecionados
+                            </h3>
+                        </div>
+                        <div id="adaptive-questions-container" class="space-y-5">
+                            <!-- Dynamic adaptive forms injected here -->
+                        </div>
+                    </div>
+
+                    <!-- Step 3: Client Details -->
+                    <div class="space-y-5">
+                        <div class="border-b border-brand-border pb-3">
+                            <h3 class="font-display text-lg font-bold text-white flex items-center gap-2.5">
+                                <span class="w-7 h-7 rounded-lg bg-brand-neon text-brand-black text-xs font-bold flex items-center justify-center">3</span>
+                                Dados do Solicitante
+                            </h3>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="client-name" class="block text-xs font-medium text-zinc-300 mb-1.5">Nome completo *</label>
+                                <input type="text" id="client-name" required placeholder="Seu nome completo" class="w-full bg-brand-surface border border-brand-border focus:border-brand-neon focus:outline-none rounded-xl px-4 py-3 text-sm text-white placeholder-zinc-600 transition-colors">
+                            </div>
+                            <div>
+                                <label for="client-phone" class="block text-xs font-medium text-zinc-300 mb-1.5">Telefone / WhatsApp *</label>
+                                <input type="tel" id="client-phone" required placeholder="(71) 90000-0000" class="w-full bg-brand-surface border border-brand-border focus:border-brand-neon focus:outline-none rounded-xl px-4 py-3 text-sm text-white placeholder-zinc-600 transition-colors">
+                            </div>
+                            <div>
+                                <label for="client-company" class="block text-xs font-medium text-zinc-300 mb-1.5">Empresa, condomínio ou estabelecimento</label>
+                                <input type="text" id="client-company" placeholder="Opcional" class="w-full bg-brand-surface border border-brand-border focus:border-brand-neon focus:outline-none rounded-xl px-4 py-3 text-sm text-white placeholder-zinc-600 transition-colors">
+                            </div>
+                            <div>
+                                <label for="client-type" class="block text-xs font-medium text-zinc-300 mb-1.5">Tipo de estabelecimento *</label>
+                                <select id="client-type" required class="w-full bg-brand-surface border border-brand-border focus:border-brand-neon focus:outline-none rounded-xl px-4 py-3 text-sm text-white transition-colors">
+                                    <option value="">Selecione...</option>
+                                    <option value="Residencial (Casa/Apartamento)">Residencial (Casa/Apartamento)</option>
+                                    <option value="Comercial">Comercial</option>
+                                    <option value="Condomínio">Condomínio</option>
+                                    <option value="Institucional">Institucional</option>
+                                    <option value="Industrial">Industrial</option>
+                                    <option value="Outro">Outro</option>
+                                </select>
+                            </div>
+                            <div class="sm:col-span-2">
+                                <label for="client-cnpj" class="block text-xs font-medium text-zinc-300 mb-1.5">CNPJ (opcional)</label>
+                                <input type="text" id="client-cnpj" placeholder="00.000.000/0000-00" class="w-full sm:w-1/2 bg-brand-surface border border-brand-border focus:border-brand-neon focus:outline-none rounded-xl px-4 py-3 text-sm text-white placeholder-zinc-600 transition-colors">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 4: Address -->
+                    <div class="space-y-5">
+                        <div class="border-b border-brand-border pb-3">
+                            <h3 class="font-display text-lg font-bold text-white flex items-center gap-2.5">
+                                <span class="w-7 h-7 rounded-lg bg-brand-neon text-brand-black text-xs font-bold flex items-center justify-center">4</span>
+                                Endereço do Atendimento
+                            </h3>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-6 gap-4">
+                            <div class="sm:col-span-2">
+                                <label for="addr-cep" class="block text-xs font-medium text-zinc-300 mb-1.5">CEP</label>
+                                <input type="text" id="addr-cep" placeholder="00000-000" class="w-full bg-brand-surface border border-brand-border focus:border-brand-neon focus:outline-none rounded-xl px-4 py-3 text-sm text-white placeholder-zinc-600">
+                            </div>
+                            <div class="sm:col-span-4">
+                                <label for="addr-street" class="block text-xs font-medium text-zinc-300 mb-1.5">Rua *</label>
+                                <input type="text" id="addr-street" required placeholder="Nome da rua ou avenida" class="w-full bg-brand-surface border border-brand-border focus:border-brand-neon focus:outline-none rounded-xl px-4 py-3 text-sm text-white placeholder-zinc-600">
+                            </div>
+                            <div class="sm:col-span-2">
+                                <label for="addr-number" class="block text-xs font-medium text-zinc-300 mb-1.5">Número *</label>
+                                <input type="text" id="addr-number" required placeholder="Nº" class="w-full bg-brand-surface border border-brand-border focus:border-brand-neon focus:outline-none rounded-xl px-4 py-3 text-sm text-white placeholder-zinc-600">
+                            </div>
+                            <div class="sm:col-span-4">
+                                <label for="addr-comp" class="block text-xs font-medium text-zinc-300 mb-1.5">Complemento</label>
+                                <input type="text" id="addr-comp" placeholder="Apto, bloco, sala, etc." class="w-full bg-brand-surface border border-brand-border focus:border-brand-neon focus:outline-none rounded-xl px-4 py-3 text-sm text-white placeholder-zinc-600">
+                            </div>
+                            <div class="sm:col-span-3">
+                                <label for="addr-neighborhood" class="block text-xs font-medium text-zinc-300 mb-1.5">Bairro *</label>
+                                <input type="text" id="addr-neighborhood" required placeholder="Seu bairro" class="w-full bg-brand-surface border border-brand-border focus:border-brand-neon focus:outline-none rounded-xl px-4 py-3 text-sm text-white placeholder-zinc-600">
+                            </div>
+                            <div class="sm:col-span-3">
+                                <label for="addr-city" class="block text-xs font-medium text-zinc-300 mb-1.5">Cidade *</label>
+                                <input type="text" id="addr-city" required placeholder="Sua cidade" class="w-full bg-brand-surface border border-brand-border focus:border-brand-neon focus:outline-none rounded-xl px-4 py-3 text-sm text-white placeholder-zinc-600">
+                            </div>
+                            <div class="sm:col-span-6">
+                                <label for="addr-ref" class="block text-xs font-medium text-zinc-300 mb-1.5">Ponto de referência</label>
+                                <input type="text" id="addr-ref" placeholder="Próximo a..." class="w-full bg-brand-surface border border-brand-border focus:border-brand-neon focus:outline-none rounded-xl px-4 py-3 text-sm text-white placeholder-zinc-600">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 5: Additional Information -->
+                    <div class="space-y-5">
+                        <div class="border-b border-brand-border pb-3">
+                            <h3 class="font-display text-lg font-bold text-white flex items-center gap-2.5">
+                                <span class="w-7 h-7 rounded-lg bg-brand-neon text-brand-black text-xs font-bold flex items-center justify-center">5</span>
+                                Informações Adicionais
+                            </h3>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                            <div>
+                                <label for="info-date" class="block text-xs font-medium text-zinc-300 mb-1.5">Data desejada</label>
+                                <input type="date" id="info-date" class="w-full bg-brand-surface border border-brand-border focus:border-brand-neon focus:outline-none rounded-xl px-4 py-3 text-sm text-white">
+                            </div>
+                            <div>
+                                <label for="info-period" class="block text-xs font-medium text-zinc-300 mb-1.5">Período de preferência</label>
+                                <select id="info-period" class="w-full bg-brand-surface border border-brand-border focus:border-brand-neon focus:outline-none rounded-xl px-4 py-3 text-sm text-white">
+                                    <option value="Indiferente">Indiferente</option>
+                                    <option value="Manhã">Manhã</option>
+                                    <option value="Tarde">Tarde</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="info-area" class="block text-xs font-medium text-zinc-300 mb-1.5">Tamanho aproximado (m²)</label>
+                                <input type="text" id="info-area" placeholder="Ex: 120 m²" class="w-full bg-brand-surface border border-brand-border focus:border-brand-neon focus:outline-none rounded-xl px-4 py-3 text-sm text-white placeholder-zinc-600">
+                            </div>
+                            <div>
+                                <label for="info-rooms" class="block text-xs font-medium text-zinc-300 mb-1.5">Quantidade de cômodos</label>
+                                <input type="text" id="info-rooms" placeholder="Ex: 5 cômodos" class="w-full bg-brand-surface border border-brand-border focus:border-brand-neon focus:outline-none rounded-xl px-4 py-3 text-sm text-white placeholder-zinc-600">
+                            </div>
+                            <div class="sm:col-span-2 lg:col-span-4">
+                                <label for="info-notes" class="block text-xs font-medium text-zinc-300 mb-1.5">Observações</label>
+                                <textarea id="info-notes" rows="3" placeholder="Alguma informação adicional importante para nossa equipe?" class="w-full bg-brand-surface border border-brand-border focus:border-brand-neon focus:outline-none rounded-xl px-4 py-3 text-sm text-white placeholder-zinc-600 resize-none"></textarea>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Error Message Box (No alert()) -->
+                    <div id="form-error-box" class="hidden p-4 rounded-xl bg-red-950/60 border border-red-500/40 text-red-200 text-sm flex items-start gap-3">
+                        <i data-lucide="alert-circle" class="w-5 h-5 text-red-400 shrink-0 mt-0.5"></i>
+                        <span id="form-error-text"></span>
+                    </div>
+
+                    <!-- Submit / Review Button -->
+                    <div class="pt-4 flex flex-col sm:flex-row items-center justify-between gap-4 border-t border-brand-border">
+                        <p class="text-xs text-zinc-500">
+                            Não exibimos estimativas automáticas. Seu orçamento será avaliado por nossa equipe.
+                        </p>
+                        <button type="submit" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-brand-neon hover:bg-brand-neonHover text-brand-black font-display font-bold text-sm sm:text-base px-8 py-4 rounded-xl transition-all shadow-neon-sm hover:shadow-neon-md">
+                            Revisar e Enviar pelo WhatsApp
+                            <i data-lucide="message-circle" class="w-5 h-5"></i>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- HISTORY & DIFFERENTIALS -->
+    <section id="historia" class="py-20 lg:py-28 bg-brand-dark border-t border-brand-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-6 space-y-6">
+                    <div class="inline-flex items-center gap-2 text-brand-neon text-xs font-semibold tracking-[0.2em] uppercase">
+                        <span class="w-2 h-2 triangle-accent bg-brand-neon inline-block"></span>
+                        Nossa Trajetória
+                    </div>
+                    <h2 class="font-display text-3xl sm:text-4xl font-bold text-white tracking-tight">
+                        EXPERIÊNCIA QUE PROTEGE.
+                    </h2>
+                    <p class="text-zinc-300 text-lg leading-relaxed">
+                        Com 35 anos de experiência, a REAL RDL DEDETIZAÇÃO construiu sua trajetória oferecendo soluções voltadas ao controle de pragas e à proteção de ambientes residenciais, comerciais e institucionais.
+                    </p>
+                    <div class="pt-4 grid grid-cols-2 gap-4">
+                        <div class="p-5 rounded-xl bg-brand-surface border border-brand-border">
+                            <span class="font-display text-3xl font-bold text-brand-neon">35</span>
+                            <p class="text-sm text-zinc-300 mt-1">Anos de experiência no setor</p>
+                        </div>
+                        <div class="p-5 rounded-xl bg-brand-surface border border-brand-border">
+                            <span class="font-display text-3xl font-bold text-white">3</span>
+                            <p class="text-sm text-zinc-300 mt-1">Frentes: Residencial, Comercial e Institucional</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Differentials Grid -->
+                <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="p-6 rounded-xl bg-brand-surface border border-brand-border hover:border-brand-neon/40 transition-colors">
+                        <i data-lucide="award" class="w-6 h-6 text-brand-neon mb-4"></i>
+                        <h3 class="font-display font-semibold text-white">35 anos de experiência</h3>
+                        <p class="text-sm text-zinc-400 mt-1.5">Trajetória sólida no mercado de controle de pragas.</p>
+                    </div>
+                    <div class="p-6 rounded-xl bg-brand-surface border border-brand-border hover:border-brand-neon/40 transition-colors">
+                        <i data-lucide="building-2" class="w-6 h-6 text-brand-neon mb-4"></i>
+                        <h3 class="font-display font-semibold text-white">Múltiplos ambientes</h3>
+                        <p class="text-sm text-zinc-400 mt-1.5">Atendimento para residências, comércios e instituições.</p>
+                    </div>
+                    <div class="p-6 rounded-xl bg-brand-surface border border-brand-border hover:border-brand-neon/40 transition-colors">
+                        <i data-lucide="shield" class="w-6 h-6 text-brand-neon mb-4"></i>
+                        <h3 class="font-display font-semibold text-white">Controle de pragas</h3>
+                        <p class="text-sm text-zinc-400 mt-1.5">Soluções direcionadas para diferentes tipos de infestações.</p>
+                    </div>
+                    <div class="p-6 rounded-xl bg-brand-surface border border-brand-border hover:border-brand-neon/40 transition-colors">
+                        <i data-lucide="droplets" class="w-6 h-6 text-brand-neon mb-4"></i>
+                        <h3 class="font-display font-semibold text-white">Higienização de reservatórios</h3>
+                        <p class="text-sm text-zinc-400 mt-1.5">Serviço especializado em tanques e caixas d'água com garantia de 6 meses.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section id="galeria" class="py-20 lg:py-28 bg-brand-black border-t border-brand-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <div class="inline-flex items-center gap-2 text-brand-neon text-xs font-semibold tracking-[0.2em] uppercase mb-3">
+                    <span class="w-2 h-2 triangle-accent bg-brand-neon inline-block"></span>
+                    Atuação em Campo
+                </div>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-white">Frentes de Atendimento</h2>
+                <p class="text-zinc-400 mt-3">Confira as principais áreas e procedimentos realizados pela empresa.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="p-6 rounded-2xl bg-brand-surface border border-brand-border hover:border-brand-neon/40 transition-all">
+                    <div class="w-11 h-11 rounded-xl bg-brand-neonDim border border-brand-neon/30 flex items-center justify-center mb-4">
+                        <i data-lucide="spray-can" class="w-5 h-5 text-brand-neon"></i>
+                    </div>
+                    <h3 class="font-display font-semibold text-white">Procedimento de Dedetização</h3>
+                    <p class="text-sm text-zinc-400 mt-1.5">Atuação direcionada para o controle de pragas em diferentes ambientes.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-brand-surface border border-brand-border hover:border-brand-neon/40 transition-all">
+                    <div class="w-11 h-11 rounded-xl bg-brand-neonDim border border-brand-neon/30 flex items-center justify-center mb-4">
+                        <i data-lucide="shield-check" class="w-5 h-5 text-brand-neon"></i>
+                    </div>
+                    <h3 class="font-display font-semibold text-white">Equipamentos de Proteção</h3>
+                    <p class="text-sm text-zinc-400 mt-1.5">Atenção à segurança durante a execução dos procedimentos.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-brand-surface border border-brand-border hover:border-brand-neon/40 transition-all">
+                    <div class="w-11 h-11 rounded-xl bg-brand-neonDim border border-brand-neon/30 flex items-center justify-center mb-4">
+                        <i data-lucide="droplets" class="w-5 h-5 text-brand-neon"></i>
+                    </div>
+                    <h3 class="font-display font-semibold text-white">Higienização de Reservatórios</h3>
+                    <p class="text-sm text-zinc-400 mt-1.5">Lavagem e conservação de tanques e caixas d'água.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-brand-surface border border-brand-border hover:border-brand-neon/40 transition-all">
+                    <div class="w-11 h-11 rounded-xl bg-brand-neonDim border border-brand-neon/30 flex items-center justify-center mb-4">
+                        <i data-lucide="store" class="w-5 h-5 text-brand-neon"></i>
+                    </div>
+                    <h3 class="font-display font-semibold text-white">Ambiente Comercial</h3>
+                    <p class="text-sm text-zinc-400 mt-1.5">Soluções voltadas para empresas, lojas e estabelecimentos.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-brand-surface border border-brand-border hover:border-brand-neon/40 transition-all">
+                    <div class="w-11 h-11 rounded-xl bg-brand-neonDim border border-brand-neon/30 flex items-center justify-center mb-4">
+                        <i data-lucide="home" class="w-5 h-5 text-brand-neon"></i>
+                    </div>
+                    <h3 class="font-display font-semibold text-white">Ambiente Residencial</h3>
+                    <p class="text-sm text-zinc-400 mt-1.5">Atendimento para casas, apartamentos e condomínios.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-brand-surface border border-brand-border hover:border-brand-neon/40 transition-all">
+                    <div class="w-11 h-11 rounded-xl bg-brand-neonDim border border-brand-neon/30 flex items-center justify-center mb-4">
+                        <i data-lucide="search" class="w-5 h-5 text-brand-neon"></i>
+                    </div>
+                    <h3 class="font-display font-semibold text-white">Inspeção Técnica</h3>
+                    <p class="text-sm text-zinc-400 mt-1.5">Avaliação dos locais afetados para definir a melhor abordagem.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section id="duvidas" class="py-20 lg:py-28 bg-brand-dark border-t border-brand-border">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <div class="inline-flex items-center gap-2 text-brand-neon text-xs font-semibold tracking-[0.2em] uppercase mb-3">
+                    <span class="w-2 h-2 triangle-accent bg-brand-neon inline-block"></span>
+                    Tire suas Dúvidas
+                </div>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-white">Perguntas Frequentes</h2>
+            </div>
+
+            <div class="space-y-4" id="faq-container">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-brand-black border-t border-brand-border pt-16 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-brand-border">
+                
+                <!-- Brand Col -->
+                <div class="md:col-span-5 space-y-5">
+                    <a href="#inicio" class="inline-flex items-center gap-3">
+                        <div class="relative w-10 h-10 flex items-center justify-center shrink-0">
+                            <svg viewBox="0 0 100 100" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M50 8L92 84H8L50 8Z" stroke="#39FF14" stroke-width="7" stroke-linejoin="round"/>
+                                <path d="M50 32L72 72H28L50 32Z" fill="#39FF14" fill-opacity="0.18" stroke="#39FF14" stroke-width="4" stroke-linejoin="round"/>
+                                <circle cx="50" cy="59" r="5" fill="#39FF14"/>
+                            </svg>
+                        </div>
+                        <div class="flex flex-col leading-none">
+                            <span class="font-display font-bold text-xl tracking-wider text-white">REAL</span>
+                            <span class="text-[10px] font-semibold tracking-[0.22em] text-brand-neon mt-0.5">RDL DEDETIZAÇÃO</span>
+                        </div>
+                    </a>
+                    <p class="text-sm text-zinc-400 max-w-sm leading-relaxed">
+                        35 anos de experiência oferecendo soluções profissionais em controle de pragas e higienização de reservatórios.
+                    </p>
+                </div>
+
+                <!-- Navigation Col -->
+                <div class="md:col-span-4 space-y-3">
+                    <h4 class="font-display font-semibold text-white text-sm uppercase tracking-wider">Navegação</h4>
+                    <ul class="grid grid-cols-2 gap-2.5 text-sm text-zinc-400">
+                        <li><a href="#inicio" class="hover:text-brand-neon transition-colors">Início</a></li>
+                        <li><a href="#servicos" class="hover:text-brand-neon transition-colors">Serviços</a></li>
+                        <li><a href="#reservatorios" class="hover:text-brand-neon transition-colors">Reservatórios</a></li>
+                        <li><a href="#garantias" class="hover:text-brand-neon transition-colors">Garantias</a></li>
+                        <li><a href="#historia" class="hover:text-brand-neon transition-colors">História</a></li>
+                        <li><a href="#galeria" class="hover:text-brand-neon transition-colors">Galeria</a></li>
+                        <li><a href="#duvidas" class="hover:text-brand-neon transition-colors">Dúvidas</a></li>
+                        <li><a href="#orcamento" class="hover:text-brand-neon transition-colors">Orçamento</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Col -->
+                <div class="md:col-span-3 space-y-4">
+                    <h4 class="font-display font-semibold text-white text-sm uppercase tracking-wider">Contato Comercial</h4>
+                    <p class="text-white font-display font-semibold text-lg flex items-center gap-2">
+                        <i data-lucide="phone" class="w-4 h-4 text-brand-neon"></i>
+                        (71) 3495-0207
+                    </p>
+                    <a href="https://wa.me/557134950207" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-brand-neon hover:bg-brand-neonHover text-brand-black font-display font-bold text-xs px-5 py-3 rounded-lg transition-all">
+                        <i data-lucide="message-circle" class="w-4 h-4"></i>
+                        FALAR NO WHATSAPP
+                    </a>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-zinc-500">
+                <p>© <span id="current-year"></span> REAL RDL DEDETIZAÇÃO. Todos os direitos reservados.</p>
+                <p>Desenvolvido com padrão institucional.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SERVICE DETAILS MODAL -->
+    <div id="service-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
+        <div class="modal-animate bg-brand-dark border border-brand-border rounded-2xl max-w-lg w-full overflow-hidden shadow-2xl">
+            <div class="p-6 pb-0 flex items-start justify-between gap-4">
+                <div class="space-y-2">
+                    <span id="modal-badge" class="hidden inline-block text-[10px] font-bold uppercase tracking-wider bg-amber-500/90 text-black px-2.5 py-1 rounded">Consultar disponibilidade</span>
+                    <h3 id="modal-title" class="font-display text-2xl font-bold text-white"></h3>
+                </div>
+                <button type="button" onclick="closeServiceModal()" aria-label="Fechar" class="p-2 rounded-full bg-brand-surface border border-brand-border text-zinc-300 hover:text-brand-neon transition-colors shrink-0">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+            <div class="p-6 space-y-4">
+                <p id="modal-desc" class="text-sm text-zinc-300 leading-relaxed"></p>
+                <div class="pt-4 flex gap-3">
+                    <button type="button" id="modal-add-btn" class="flex-1 bg-brand-neon hover:bg-brand-neonHover text-brand-black font-display font-bold text-sm py-3 rounded-xl transition-colors">
+                        Adicionar ao orçamento
+                    </button>
+                    <button type="button" onclick="closeServiceModal()" class="px-5 py-3 rounded-xl bg-brand-surface border border-brand-border text-zinc-300 hover:text-white text-sm font-medium transition-colors">
+                        Fechar
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- QUOTE REVIEW MODAL (Before opening WhatsApp) -->
+    <div id="review-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/85 backdrop-blur-sm">
+        <div class="modal-animate bg-brand-dark border border-brand-border rounded-2xl max-w-2xl w-full max-h-[90vh] flex flex-col overflow-hidden shadow-2xl">
+            <div class="p-6 border-b border-brand-border flex items-center justify-between">
+                <div>
+                    <h3 class="font-display text-xl font-bold text-white">Revisão do Orçamento</h3>
+                    <p class="text-xs text-zinc-400 mt-0.5">Confira os dados antes de abrir o WhatsApp para confirmar o envio.</p>
+                </div>
+                <button type="button" onclick="closeReviewModal()" class="p-2 rounded-lg text-zinc-400 hover:text-white">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+            
+            <div class="p-6 overflow-y-auto space-y-4 flex-1">
+                <pre id="review-summary-text" class="whitespace-pre-wrap font-sans text-sm text-zinc-200 bg-brand-surface border border-brand-border rounded-xl p-5 leading-relaxed"></pre>
+            </div>
+
+            <div class="p-6 border-t border-brand-border flex flex-col sm:flex-row gap-3 justify-end">
+                <button type="button" onclick="closeReviewModal()" class="px-5 py-3 rounded-xl bg-brand-surface border border-brand-border text-zinc-300 hover:text-white text-sm font-medium transition-colors">
+                    Editar informações
+                </button>
+                <a id="whatsapp-send-link" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-brand-neon hover:bg-brand-neonHover text-brand-black font-display font-bold text-sm px-6 py-3 rounded-xl transition-all shadow-neon-sm">
+                    <i data-lucide="message-circle" class="w-5 h-5"></i>
+                    Abrir WhatsApp e Enviar
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 hidden bg-brand-dark border border-brand-neon/50 text-white px-5 py-3 rounded-xl shadow-2xl flex items-center gap-2.5 text-sm font-medium">
+        <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-neon"></i>
+        <span id="toast-message">Serviço adicionado ao orçamento</span>
+    </div>
+
+    <script>
+        // ============================================================
+        // DATA: SERVICES CATALOG
+        // ============================================================
+        const servicesData = [
+            // Main Confirmed Services (5)
+            {
+                id: 'roedores',
+                name: 'Controle de roedores',
+                category: 'principais',
+                consult: false,
+                desc: 'Manejo técnico voltado à identificação de focos, controle e prevenção de ratos e camundongos em ambientes urbanos.',
+                img: 'https://placehold.co/640x420/111512/39FF14?text=Rato+Urbano+%2F+Controle+de+Roedores'
+            },
+            {
+                id: 'baratas',
+                name: 'Controle de baratas',
+                category: 'principais',
+                consult: false,
+                desc: 'Aplicação direcionada para controle de baratas em residências, comércios, cozinhas e áreas de circulação.',
+                img: 'https://placehold.co/640x420/111512/39FF14?text=Barata+%2F+Controle+de+Baratas'
+            },
+            {
+                id: 'formigas',
+                name: 'Controle de formigas',
+                category: 'principais',
+                consult: false,
+                desc: 'Atuação em trilhas e pontos de infestação para o controle efetivo de formigas urbanas em ambientes internos e externos.',
+                img: 'https://placehold.co/640x420/111512/39FF14?text=Formigas+em+Trilha+%2F+Controle'
+            },
+            {
+                id: 'cupins',
+                name: 'Controle de cupins',
+                category: 'principais',
+                consult: false,
+                desc: 'Inspeção e tratamento para proteção de estruturas, móveis e madeiras contra infestações de cupins.',
+                img: 'https://placehold.co/640x420/111512/39FF14?text=Cupins+%2F+Madeira+Atacada'
+            },
+            {
+                id: 'lacraias',
+                name: 'Controle de lacraias',
+                category: 'principais',
+                consult: false,
+                desc: 'Procedimento específico para controle de lacraias em áreas úmidas, jardins, ralos e ambientes internos.',
+                img: 'https://placehold.co/640x420/111512/39FF14?text=Lacraia+%2F+Controle+de+Lacraias'
+            },
+            // Additional Services for Consultation (15)
+            { id: 'mosquitos', name: 'Controle de mosquitos e pernilongos', category: 'consulta', consult: true, desc: 'Consulte a disponibilidade para controle de mosquitos e pernilongos no seu ambiente.', img: 'https://placehold.co/640x420/111315/39FF14?text=Mosquito+e+Pernilongo' },
+            { id: 'moscas', name: 'Controle de moscas', category: 'consulta', consult: true, desc: 'Consulte a disponibilidade para controle de moscas em áreas internas e externas.', img: 'https://placehold.co/640x420/111315/39FF14?text=Moscas' },
+            { id: 'percevejos', name: 'Controle de percevejos', category: 'consulta', consult: true, desc: 'Consulte a disponibilidade para inspeção e controle de percevejos.', img: 'https://placehold.co/640x420/111315/39FF14?text=Percevejos' },
+            { id: 'pulgas', name: 'Controle de pulgas', category: 'consulta', consult: true, desc: 'Consulte a disponibilidade para controle de pulgas em ambientes infestados.', img: 'https://placehold.co/640x420/111315/39FF14?text=Pulgas' },
+            { id: 'carrapatos', name: 'Controle de carrapatos', category: 'consulta', consult: true, desc: 'Consulte a disponibilidade para controle de carrapatos em residências e áreas externas.', img: 'https://placehold.co/640x420/111315/39FF14?text=Carrapatos' },
+            { id: 'tracas', name: 'Controle de traças', category: 'consulta', consult: true, desc: 'Consulte a disponibilidade para controle de traças.', img: 'https://placehold.co/640x420/111315/39FF14?text=Tracas' },
+            { id: 'peixinhos', name: 'Controle de peixinhos-de-prata', category: 'consulta', consult: true, desc: 'Consulte a disponibilidade para controle de peixinhos-de-prata.', img: 'https://placehold.co/640x420/111315/39FF14?text=Peixinho-de-prata' },
+            { id: 'vespas', name: 'Controle de vespas', category: 'consulta', consult: true, desc: 'Consulte a disponibilidade para avaliação e controle de vespas.', img: 'https://placehold.co/640x420/111315/39FF14?text=Vespas' },
+            { id: 'marimbondos', name: 'Controle de marimbondos', category: 'consulta', consult: true, desc: 'Consulte a disponibilidade para avaliação e controle de marimbondos.', img: 'https://placehold.co/640x420/111315/39FF14?text=Marimbondos' },
+            { id: 'aranhas', name: 'Controle de aranhas', category: 'consulta', consult: true, desc: 'Consulte a disponibilidade para controle de aranhas.', img: 'https://placehold.co/640x420/111315/39FF14?text=Aranhas' },
+            { id: 'escorpioes', name: 'Controle de escorpiões', category: 'consulta', consult: true, desc: 'Consulte a disponibilidade para controle de escorpiões.', img: 'https://placehold.co/640x420/111315/39FF14?text=Escorpioes' },
+            { id: 'brocas', name: 'Controle de brocas', category: 'consulta', consult: true, desc: 'Consulte a disponibilidade para controle de brocas em madeira.', img: 'https://placehold.co/640x420/111315/39FF14?text=Brocas' },
+            { id: 'gorgulhos', name: 'Controle de gorgulhos', category: 'consulta', consult: true, desc: 'Consulte a disponibilidade para controle de gorgulhos.', img: 'https://placehold.co/640x420/111315/39FF14?text=Gorgulhos' },
+            { id: 'tracas_alimentos', name: 'Controle de traças de alimentos', category: 'consulta', consult: true, desc: 'Consulte a disponibilidade para controle de traças de alimentos.', img: 'https://placehold.co/640x420/111315/39FF14?text=Tracas+de+Alimentos' },
+            { id: 'lagartas', name: 'Controle de lagartas', category: 'consulta', consult: true, desc: 'Consulte a disponibilidade para controle de lagartas.', img: 'https://placehold.co/640x420/111315/39FF14?text=Lagartas' },
+        ];
+
+        // Extra option for the quote form (Higienização de Reservatórios)
+        const reservoirQuoteOption = {
+            id: 'reservatorios',
+            name: 'Higienização de tanques e reservatórios',
+            consult: false
+        };
+
+        const allQuoteOptions = [...servicesData, reservoirQuoteOption];
+
+        // FAQ Data
+        const faqData = [
+            {
+                q: 'Como solicitar um orçamento?',
+                a: 'Você pode utilizar o nosso Sistema de Orçamento Inteligente nesta página, selecionando os serviços desejados, preenchendo as informações do local e enviando o resumo diretamente para o nosso WhatsApp comercial.'
+            },
+            {
+                q: 'Quais serviços são oferecidos?',
+                a: 'Nossos serviços principais incluem controle de roedores, baratas, formigas, cupins, lacraias e higienização de tanques e reservatórios. Também possuímos outros serviços sob consulta de disponibilidade.'
+            },
+            {
+                q: 'Como funciona o atendimento?',
+                a: 'Após o envio da sua solicitação pelo WhatsApp, nossa equipe analisa as informações do ambiente e retorna com as orientações e agendamento conforme a disponibilidade.'
+            },
+            {
+                q: 'Qual é a garantia dos serviços?',
+                a: 'Oferecemos garantia de até 3 meses para controle de pragas e garantia de 6 meses para lavagem de tanques e reservatórios, conforme as condições informadas pela empresa.'
+            },
+            {
+                q: 'Como funciona a higienização de reservatórios?',
+                a: 'O serviço é voltado à limpeza e conservação do reservatório ou tanque. No formulário de orçamento, você pode informar a quantidade, capacidade aproximada e condições de acesso.'
+            },
+            {
+                q: 'Como entrar em contato com a empresa?',
+                a: 'Você pode ligar para o telefone comercial (71) 3495-0207 ou clicar nos botões de WhatsApp distribuídos pelo site.'
+            }
+        ];
+
+        // State
+        let selectedServices = new Set();
+
+        // ============================================================
+        // INITIALIZATION
+        // ============================================================
+        document.addEventListener('DOMContentLoaded', () => {
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+            lucide.createIcons();
+            renderServices('principais');
+            renderQuoteCheckboxes();
+            renderFAQ();
+            setupMobileMenu();
+            setupFormSubmission();
+        });
+
+        // ============================================================
+        // SERVICES GRID & FILTERING
+        // ============================================================
+        function filterServices(filter) {
+            const tabs = ['principais', 'consulta', 'todos'];
+            tabs.forEach(t => {
+                const el = document.getElementById(`tab-${t}`);
+                if (t === filter) {
+                    el.className = 'px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all bg-brand-neon text-brand-black';
+                } else {
+                    el.className = 'px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all text-zinc-400 hover:text-white';
+                }
+            });
+            renderServices(filter);
+        }
+
+        function renderServices(filter) {
+            const grid = document.getElementById('services-grid');
+            const list = filter === 'todos' ? servicesData : servicesData.filter(s => s.category === filter);
+            
+            grid.innerHTML = list.map(s => `
+                <article class="flex flex-col bg-brand-surface border border-brand-border hover:border-brand-neon/40 rounded-2xl overflow-hidden transition-all duration-300 group">
+                    <div class="p-6 flex-1 flex flex-col">
+                        <div class="flex items-start justify-between gap-3 mb-3">
+                            <div class="w-10 h-10 rounded-lg bg-brand-neonDim border border-brand-neon/30 flex items-center justify-center shrink-0">
+                                <i data-lucide="shield-check" class="w-5 h-5 text-brand-neon"></i>
+                            </div>
+                            ${s.consult ? `<span class="text-[10px] font-bold uppercase tracking-wider bg-brand-dark border border-amber-400/60 text-amber-300 px-2.5 py-1 rounded-md">Consultar disponibilidade</span>` : ''}
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-white group-hover:text-brand-neon transition-colors">${s.name}</h3>
+                        <p class="text-sm text-zinc-400 mt-2 flex-1 leading-relaxed">${s.desc}</p>
+                        <div class="mt-5 pt-4 border-t border-brand-border/70 flex flex-col sm:flex-row gap-2.5">
+                            <button type="button" onclick="openServiceModal('${s.id}')" class="flex-1 px-4 py-2.5 rounded-lg bg-brand-dark border border-brand-border hover:border-zinc-500 text-xs font-semibold text-zinc-200 transition-colors">
+                                Conhecer serviço
+                            </button>
+                            <button type="button" onclick="toggleServiceSelection('${s.id}', true)" class="flex-1 px-4 py-2.5 rounded-lg bg-brand-neonDim border border-brand-neon/40 hover:bg-brand-neon hover:text-brand-black text-xs font-bold text-brand-neon transition-all">
+                                Adicionar ao orçamento
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            `).join('');
+            lucide.createIcons();
+        }
+
+        // ============================================================
+        // SERVICE DETAILS MODAL
+        // ============================================================
+        function openServiceModal(id) {
+            const s = servicesData.find(item => item.id === id);
+            if (!s) return;
+            document.getElementById('modal-title').textContent = s.name;
+            document.getElementById('modal-desc').textContent = s.desc;
+            
+            const badge = document.getElementById('modal-badge');
+            if (s.consult) badge.classList.remove('hidden');
+            else badge.classList.add('hidden');
+
+            document.getElementById('modal-add-btn').onclick = () => {
+                toggleServiceSelection(s.id, true);
+                closeServiceModal();
+            };
+
+            document.getElementById('service-modal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeServiceModal() {
+            document.getElementById('service-modal').classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        // ============================================================
+        // QUOTE SYSTEM: CHECKBOXES & ADAPTIVE QUESTIONS
+        // ============================================================
+        function renderQuoteCheckboxes() {
+            const container = document.getElementById('quote-services-checkboxes');
+            container.innerHTML = allQuoteOptions.map(opt => `
+                <label class="flex items-start gap-3 p-3 rounded-xl bg-brand-surface border border-brand-border hover:border-brand-neon/40 cursor-pointer transition-colors select-none">
+                    <input type="checkbox" value="${opt.id}" onchange="onQuoteCheckboxChange(this)" class="mt-0.5 w-4 h-4 accent-[#39FF14] rounded cursor-pointer shrink-0">
+                    <span class="text-xs font-medium text-zinc-200 leading-snug">
+                        ${opt.name}
+                        ${opt.consult ? '<span class="block text-[10px] text-amber-400 mt-0.5">Consultar disponibilidade</span>' : ''}
+                    </span>
+                </label>
+            `).join('');
+        }
+
+        function onQuoteCheckboxChange(checkbox) {
+            if (checkbox.checked) selectedServices.add(checkbox.value);
+            else selectedServices.delete(checkbox.value);
+            updateSelectionUI();
+        }
+
+        function toggleServiceSelection(id, showNotice = false) {
+            selectedServices.add(id);
+            const checkbox = document.querySelector(`#quote-services-checkboxes input[value="${id}"]`);
+            if (checkbox) checkbox.checked = true;
+            updateSelectionUI();
+            if (showNotice) {
+                const s = allQuoteOptions.find(x => x.id === id);
+                showToast(`"${s ? s.name : 'Serviço'}" adicionado ao orçamento.`);
+            }
+        }
+
+        function addServiceAndScroll(id) {
+            toggleServiceSelection(id, true);
+            document.getElementById('orcamento').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function updateSelectionUI() {
+            const count = selectedServices.size;
+            document.getElementById('selected-count-label').textContent = `${count} selecionado${count === 1 ? '' : 's'}`;
+            
+            const headerBadge = document.getElementById('header-cart-badge');
+            const headerCount = document.getElementById('header-cart-count');
+            if (count > 0) {
+                headerBadge.classList.remove('hidden');
+                headerCount.textContent = count;
+            } else {
+                headerBadge.classList.add('hidden');
+            }
+
+            renderAdaptiveQuestions();
+        }
+
+        function renderAdaptiveQuestions() {
+            const wrapper = document.getElementById('adaptive-questions-wrapper');
+            const container = document.getElementById('adaptive-questions-container');
+            
+            const blocks = [];
+
+            if (selectedServices.has('roedores')) {
+                blocks.push(`
+                    <div class="p-5 rounded-xl bg-brand-surface border border-brand-border space-y-4">
+                        <h4 class="font-display font-bold text-sm text-brand-neon uppercase tracking-wider">Roedores</h4>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs text-zinc-300 mb-1">Onde foram encontrados?</label>
+                                <input type="text" data-adapt="roedores-onde" placeholder="Ex: cozinha, depósito, jardim" class="w-full bg-brand-dark border border-brand-border focus:border-brand-neon rounded-lg px-3 py-2.5 text-sm text-white">
+                            </div>
+                            <div>
+                                <label class="block text-xs text-zinc-300 mb-1">Qual a quantidade aproximada?</label>
+                                <input type="text" data-adapt="roedores-qtd" placeholder="Ex: 2 a 3 vistos" class="w-full bg-brand-dark border border-brand-border focus:border-brand-neon rounded-lg px-3 py-2.5 text-sm text-white">
+                            </div>
+                            <div>
+                                <label class="block text-xs text-zinc-300 mb-1">Existem sinais de infestação?</label>
+                                <input type="text" data-adapt="roedores-sinais" placeholder="Ex: fezes, roeduras, barulhos" class="w-full bg-brand-dark border border-brand-border focus:border-brand-neon rounded-lg px-3 py-2.5 text-sm text-white">
+                            </div>
+                            <div>
+                                <label class="block text-xs text-zinc-300 mb-1">Ambiente interno ou externo?</label>
+                                <select data-adapt="roedores-amb" class="w-full bg-brand-dark border border-brand-border focus:border-brand-neon rounded-lg px-3 py-2.5 text-sm text-white">
+                                    <option value="Interno">Interno</option>
+                                    <option value="Externo">Externo</option>
+                                    <option value="Ambos (Interno e Externo)">Ambos</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                `);
+            }
+
+            if (selectedServices.has('baratas')) {
+                blocks.push(`
+                    <div class="p-5 rounded-xl bg-brand-surface border border-brand-border space-y-4">
+                        <h4 class="font-display font-bold text-sm text-brand-neon uppercase tracking-wider">Baratas</h4>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                            <div>
+                                <label class="block text-xs text-zinc-300 mb-1">Em qual ambiente aparecem?</label>
+                                <input type="text" data-adapt="baratas-amb" placeholder="Ex: cozinha, banheiro" class="w-full bg-brand-dark border border-brand-border focus:border-brand-neon rounded-lg px-3 py-2.5 text-sm text-white">
+                            </div>
+                            <div>
+                                <label class="block text-xs text-zinc-300 mb-1">Com que frequência?</label>
+                                <input type="text" data-adapt="baratas-freq" placeholder="Ex: diariamente, à noite" class="w-full bg-brand-dark border border-brand-border focus:border-brand-neon rounded-lg px-3 py-2.5 text-sm text-white">
+                            </div>
+                            <div>
+                                <label class="block text-xs text-zinc-300 mb-1">Nível da infestação</label>
+                                <select data-adapt="baratas-nivel" class="w-full bg-brand-dark border border-brand-border focus:border-brand-neon rounded-lg px-3 py-2.5 text-sm text-white">
+                                    <option value="Pequena">Pequena</option>
+                                    <option value="Moderada">Moderada</option>
+                                    <option value="Intensa">Intensa</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                `);
+            }
+
+            if (selectedServices.has('formigas')) {
+                blocks.push(`
+                    <div class="p-5 rounded-xl bg-brand-surface border border-brand-border space-y-4">
+                        <h4 class="font-display font-bold text-sm text-brand-neon uppercase tracking-wider">Formigas</h4>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                            <div>
+                                <label class="block text-xs text-zinc-300 mb-1">Onde aparecem?</label>
+                                <input type="text" data-adapt="formigas-onde" placeholder="Ex: pia, armários" class="w-full bg-brand-dark border border-brand-border focus:border-brand-neon rounded-lg px-3 py-2.5 text-sm text-white">
+                            </div>
+                            <div>
+                                <label class="block text-xs text-zinc-300 mb-1">Existe trilha ou foco identificado?</label>
+                                <select data-adapt="formigas-foco" class="w-full bg-brand-dark border border-brand-border focus:border-brand-neon rounded-lg px-3 py-2.5 text-sm text-white">
+                                    <option value="Sim">Sim</option>
+                                    <option value="Não">Não</option>
+                                    <option value="Não sei informar">Não sei informar</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-xs text-zinc-300 mb-1">Com que frequência aparecem?</label>
+                                <input type="text" data-adapt="formigas-freq" placeholder="Ex: todos os dias" class="w-full bg-brand-dark border border-brand-border focus:border-brand-neon rounded-lg px-3 py-2.5 text-sm text-white">
+                            </div>
+                        </div>
+                    </div>
+                `);
+            }
+
+            if (selectedServices.has('cupins')) {
+                blocks.push(`
+                    <div class="p-5 rounded-xl bg-brand-surface border border-brand-border space-y-4">
+                        <h4 class="font-display font-bold text-sm text-brand-neon uppercase tracking-wider">Cupins</h4>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                            <div>
+                                <label class="block text-xs text-zinc-300 mb-1">Qual material foi afetado?</label>
+                                <input type="text" data-adapt="cupins-mat" placeholder="Ex: porta, armário, teto" class="w-full bg-brand-dark border border-brand-border focus:border-brand-neon rounded-lg px-3 py-2.5 text-sm text-white">
+                            </div>
+                            <div>
+                                <label class="block text-xs text-zinc-300 mb-1">Onde está localizado?</label>
+                                <input type="text" data-adapt="cupins-loc" placeholder="Ex: quarto, sala" class="w-full bg-brand-dark border border-brand-border focus:border-brand-neon rounded-lg px-3 py-2.5 text-sm text-white">
+                            </div>
+                            <div>
+                                <label class="block text-xs text-zinc-300 mb-1">Dimensão aproximada da área</label>
+                                <input type="text" data-adapt="cupins-dim" placeholder="Ex: 1 porta / 2m²" class="w-full bg-brand-dark border border-brand-border focus:border-brand-neon rounded-lg px-3 py-2.5 text-sm text-white">
+                            </div>
+                        </div>
+                    </div>
+                `);
+            }
+
+            if (selectedServices.has('lacraias')) {
+                blocks.push(`
+                    <div class="p-5 rounded-xl bg-brand-surface border border-brand-border space-y-4">
+                        <h4 class="font-display font-bold text-sm text-brand-neon uppercase tracking-wider">Lacraias</h4>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs text-zinc-300 mb-1">Onde foram encontradas?</label>
+                                <input type="text" data-adapt="lacraias-onde" placeholder="Ex: banheiro, ralos, área externa" class="w-full bg-brand-dark border border-brand-border focus:border-brand-neon rounded-lg px-3 py-2.5 text-sm text-white">
+                            </div>
+                            <div>
+                                <label class="block text-xs text-zinc-300 mb-1">Com que frequência aparecem?</label>
+                                <input type="text" data-adapt="lacraias-freq" placeholder="Ex: ocasionalmente, semanalmente" class="w-full bg-brand-dark border border-brand-border focus:border-brand-neon rounded-lg px-3 py-2.5 text-sm text-white">
+                            </div>
+                        </div>
+                    </div>
+                `);
+            }
+
+            if (selectedServices.has('reservatorios')) {
+                blocks.push(`
+                    <div class="p-5 rounded-xl bg-brand-surface border border-brand-border space-y-4">
+                        <h4 class="font-display font-bold text-sm text-brand-neon uppercase tracking-wider">Reservatórios e Tanques</h4>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs text-zinc-300 mb-1">Quantidade de reservatórios</label>
+                                <input type="text" data-adapt="res-qtd" placeholder="Ex: 1 caixa / 2 tanques" class="w-full bg-brand-dark border border-brand-border focus:border-brand-neon rounded-lg px-3 py-2.5 text-sm text-white">
+                            </div>
+                            <div>
+                                <label class="block text-xs text-zinc-300 mb-1">Capacidade aproximada (litros)</label>
+                                <input type="text" data-adapt="res-cap" placeholder="Ex: 1.000L, 5.000L" class="w-full bg-brand-dark border border-brand-border focus:border-brand-neon rounded-lg px-3 py-2.5 text-sm text-white">
+                            </div>
+                            <div>
+                                <label class="block text-xs text-zinc-300 mb-1">Tipo de reservatório</label>
+                                <input type="text" data-adapt="res-tipo" placeholder="Ex: fibra, polietileno, alvenaria" class="w-full bg-brand-dark border border-brand-border focus:border-brand-neon rounded-lg px-3 py-2.5 text-sm text-white">
+                            </div>
+                            <div>
+                                <label class="block text-xs text-zinc-300 mb-1">Condições de acesso</label>
+                                <input type="text" data-adapt="res-acesso" placeholder="Ex: fácil, escada, telhado" class="w-full bg-brand-dark border border-brand-border focus:border-brand-neon rounded-lg px-3 py-2.5 text-sm text-white">
+                            </div>
+                        </div>
+                    </div>
+                `);
+            }
+
+            if (blocks.length > 0) {
+                wrapper.classList.remove('hidden');
+                container.innerHTML = blocks.join('');
+            } else {
+                wrapper.classList.add('hidden');
+                container.innerHTML = '';
+            }
+        }
+
+        // ============================================================
+        // FORM VALIDATION & WHATSAPP MESSAGE GENERATION
+        // ============================================================
+        function setupFormSubmission() {
+            const form = document.getElementById('quote-form');
+            const errorBox = document.getElementById('form-error-box');
+            const errorText = document.getElementById('form-error-text');
+
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+                errorBox.classList.add('hidden');
+
+                if (selectedServices.size === 0) {
+                    errorText.textContent = 'Selecione pelo menos um serviço antes de continuar.';
+                    errorBox.classList.remove('hidden');
+                    return;
+                }
+
+                const name = document.getElementById('client-name').value.trim();
+                const phone = document.getElementById('client-phone').value.trim();
+                const type = document.getElementById('client-type').value.trim();
+                const street = document.getElementById('addr-street').value.trim();
+                const number = document.getElementById('addr-number').value.trim();
+                const neighborhood = document.getElementById('addr-neighborhood').value.trim();
+                const city = document.getElementById('addr-city').value.trim();
+
+                if (!name || !phone || !type || !street || !number || !neighborhood || !city) {
+                    errorText.textContent = 'Por favor, preencha todos os campos obrigatórios marcados com (*).';
+                    errorBox.classList.remove('hidden');
+                    return;
+                }
+
+                const selectedNames = Array.from(selectedServices).map(id => {
+                    const obj = allQuoteOptions.find(o => o.id === id);
+                    return `• ${obj.name}${obj.consult ? ' (Consultar disponibilidade)' : ''}`;
+                }).join('\n');
+
+                // Collect adaptive fields
+                const adaptLines = [];
+                document.querySelectorAll('[data-adapt]').forEach(el => {
+                    const val = el.value.trim();
+                    if (val) {
+                        const label = el.previousElementSibling ? el.previousElementSibling.textContent : el.dataset.adapt;
+                        adaptLines.push(`- ${label}: ${val}`);
+                    }
+                });
+
+                const company = document.getElementById('client-company').value.trim();
+                const cnpj = document.getElementById('client-cnpj').value.trim();
+                const cep = document.getElementById('addr-cep').value.trim();
+                const comp = document.getElementById('addr-comp').value.trim();
+                const ref = document.getElementById('addr-ref').value.trim();
+                const date = document.getElementById('info-date').value.trim();
+                const period = document.getElementById('info-period').value.trim();
+                const area = document.getElementById('info-area').value.trim();
+                const rooms = document.getElementById('info-rooms').value.trim();
+                const notes = document.getElementById('info-notes').value.trim();
+
+                let msg = `*SOLICITAÇÃO DE ORÇAMENTO - REAL RDL DEDETIZAÇÃO*\n\n`;
+                msg += `*SERVIÇOS SELECIONADOS:*\n${selectedNames}\n\n`;
+                
+                if (adaptLines.length > 0) {
+                    msg += `*DETALHES ESPECÍFICOS:*\n${adaptLines.join('\n')}\n\n`;
+                }
+
+                msg += `*DADOS DO SOLICITANTE:*\n`;
+                msg += `Nome: ${name}\n`;
+                msg += `Telefone: ${phone}\n`;
+                if (company) msg += `Empresa/Condomínio: ${company}\n`;
+                msg += `Tipo: ${type}\n`;
+                if (cnpj) msg += `CNPJ: ${cnpj}\n`;
+                msg += `\n`;
+
+                msg += `*ENDEREÇO:*\n`;
+                if (cep) msg += `CEP: ${cep}\n`;
+                msg += `${street}, Nº ${number}${comp ? ` - ${comp}` : ''}\n`;
+                msg += `Bairro: ${neighborhood} - ${city}\n`;
+                if (ref) msg += `Referência: ${ref}\n`;
+                msg += `\n`;
+
+                msg += `*INFORMAÇÕES ADICIONAIS:*\n`;
+                if (date) msg += `Data desejada: ${date}\n`;
+                msg += `Período: ${period}\n`;
+                if (area) msg += `Área aprox.: ${area}\n`;
+                if (rooms) msg += `Cômodos: ${rooms}\n`;
+                if (notes) msg += `Observações: ${notes}\n`;
+
+                document.getElementById('review-summary-text').textContent = msg;
+                const encoded = encodeURIComponent(msg);
+                document.getElementById('whatsapp-send-link').href = `https://wa.me/557134950207?text=${encoded}`;
+
+                document.getElementById('review-modal').classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+            });
+        }
+
+        function closeReviewModal() {
+            document.getElementById('review-modal').classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        // ============================================================
+        // FAQ ACCORDION
+        // ============================================================
+        function renderFAQ() {
+            const container = document.getElementById('faq-container');
+            container.innerHTML = faqData.map((item, idx) => `
+                <div class="rounded-xl bg-brand-surface border border-brand-border overflow-hidden">
+                    <button type="button" onclick="toggleFAQ(${idx})" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4 hover:text-brand-neon transition-colors">
+                        <span class="font-display font-semibold text-sm sm:text-base text-white">${item.q}</span>
+                        <i data-lucide="chevron-down" id="faq-icon-${idx}" class="w-5 h-5 text-brand-neon shrink-0 transition-transform duration-200"></i>
+                    </button>
+                    <div id="faq-body-${idx}" class="hidden px-6 pb-5 text-sm text-zinc-400 leading-relaxed border-t border-brand-border/50 pt-3">
+                        ${item.a}
+                    </div>
+                </div>
+            `).join('');
+            lucide.createIcons();
+        }
+
+        function toggleFAQ(idx) {
+            const body = document.getElementById(`faq-body-${idx}`);
+            const icon = document.getElementById(`faq-icon-${idx}`);
+            const isHidden = body.classList.contains('hidden');
+            body.classList.toggle('hidden');
+            icon.style.transform = isHidden ? 'rotate(180deg)' : 'rotate(0deg)';
+        }
+
+        // ============================================================
+        // MOBILE MENU & TOAST
+        // ============================================================
+        function setupMobileMenu() {
+            const btn = document.getElementById('mobile-menu-btn');
+            const menu = document.getElementById('mobile-menu');
+            btn.addEventListener('click', () => {
+                menu.classList.toggle('hidden');
+            });
+            document.querySelectorAll('.mobile-nav-link').forEach(link => {
+                link.addEventListener('click', () => {
+                    menu.classList.add('hidden');
+                });
+            });
+        }
+
+        let toastTimer;
+        function showToast(text) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-message').textContent = text;
+            toast.classList.remove('hidden');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 3200);
+        }
+    </script>
+</body>
+</html>
